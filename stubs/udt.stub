@@ -1,0 +1,26 @@
+<?php
+
+namespace {{ namespace }};
+
+{{ imports }}
+
+{{ docblock }}
+class {{ class }} extends Model
+{
+{{ traits }}
+
+    protected $connection = {{ connection }};
+
+    protected $table = {{ table }};
+
+{{ key }}
+
+    public $timestamps = false;
+
+    // SQL Server reads this format the same way in every login language.
+    protected $dateFormat = 'Ymd H:i:s.v';
+
+{{ fillable }}
+
+{{ casts }}
+}

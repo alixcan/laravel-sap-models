@@ -1,0 +1,4 @@
+    public function {{ name }}(): {{ type }}
+    {
+        return $this->{{ method }}({{ related }}::class, {{ foreignKey }}, {{ relatedKey }});
+    }

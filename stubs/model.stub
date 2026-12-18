@@ -1,0 +1,25 @@
+<?php
+
+namespace {{ namespace }};
+
+{{ imports }}
+
+{{ docblock }}
+class {{ class }} extends Model
+{
+{{ traits }}
+
+    protected $connection = {{ connection }};
+
+    protected $table = {{ table }};
+
+{{ key }}
+
+    public $timestamps = false;
+
+{{ fillable }}
+
+{{ casts }}
+
+{{ relations }}
+}
